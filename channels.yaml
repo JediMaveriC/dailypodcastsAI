@@ -1,0 +1,36 @@
+# YouTube channels to monitor daily.
+# Use the @handle URL format. The script appends /videos automatically.
+channels:
+  - name: The AI Daily Brief
+    url: https://www.youtube.com/@AIDailyBrief
+  - name: Matthew Berman
+    url: https://www.youtube.com/@matthew_berman
+  - name: TheAIGRID
+    url: https://www.youtube.com/@TheAiGrid
+  - name: All About AI
+    url: https://www.youtube.com/@AllAboutAI
+  - name: Nate Herk
+    url: https://www.youtube.com/@nateherk
+  - name: Matt Wolfe
+    url: https://www.youtube.com/@mreflow
+  - name: Jeff Su
+    url: https://www.youtube.com/@JeffSu
+  - name: Chase-H-AI
+    url: https://www.youtube.com/@Chase-H-AI
+  - name: Five AI
+    url: https://www.youtube.com/@fiveai
+
+# Topics used by Claude to pick the most relevant videos from each day's results.
+# Be specific — these are read verbatim at filter time.
+topics:
+  - artificial intelligence and LLMs
+  - software engineering and developer tools
+  - technology news and gadgets
+
+# How many videos to include in one notebook (NotebookLM handles up to 50 sources).
+# 5-10 is optimal for a ~20-minute Audio Overview.
+max_sources: 9
+
+# How many days back to look for new videos (default 1 = yesterday + today).
+# Auto-expands to 3 on Mondays to cover the weekend.
+days_back: 1
